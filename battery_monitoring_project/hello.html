@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action=""> 
+        <p><h2>Select One Option..</h2>
+            <select name="s" id="" size="1">
+                <option value="">juke box</option>
+                <option value="abc.mp3">audio</option>
+                 <option value="abc1.mp4">video</option>
+                <option value="">image</option>
+                 <option value="">document</option>
+                <option value="">ppt</option>
+            </select>
+        </p>
+        <div align="center"><center>
+            <table border="0" cellpadding="3" cellspacing="5">
+                <tr>
+                    <td>
+                        <input type="button" name="play" value="play" onclick="window.top.parent.location=s.options[s.selectedIndex].value">
+                    </td>
+                </tr>
+            </table>
+        </center>
+
+        </div>
+    </form>
+</body>
+</html>
